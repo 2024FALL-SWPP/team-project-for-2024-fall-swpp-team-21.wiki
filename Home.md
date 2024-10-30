@@ -4,7 +4,10 @@ Welcome to the team-project-for-2024-fall-swpp-team-21 wiki!
 
 * [프로젝트 제안서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-21/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
 
-  * [발표자료 (pdf)](https://github.com/user-attachments/files/17567833/_team21.pdf)
+  * [pdf](https://github.com/user-attachments/files/17567860/SWPP_team21_.pdf)
+
+  * [발표자료 (pdf)](https://github.com/user-attachments/files/17567867/SWPP_.pdf)
+
 
 * [세부사항 정리 (Google Spreadsheet)](https://docs.google.com/spreadsheets/d/1pL9d3G4z-8fTnMiNm2kkbNpBtQok8QvdgyK0LqSQoMc)
 
